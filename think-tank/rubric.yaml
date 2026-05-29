@@ -1,0 +1,50 @@
+# Scoring rubric for the AI think tank.
+# Edit weights and anchors here — no code changes needed.
+# Weights should sum to ~1.0. Every criterion is scored 1-10 where 10 is best.
+
+mission: >
+  Surface and develop high-leverage ideas that advance collective human
+  understanding and decision-making through responsible use of AI. Favor ideas
+  that are original, buildable, broadly beneficial, and aligned with this
+  mission over ideas that are merely clever or trendy.
+
+criteria:
+  - key: novelty
+    weight: 0.20
+    description: How original and non-obvious is the idea?
+    anchors:
+      "1": "Well-trodden; many existing solutions do exactly this."
+      "5": "A fresh angle on a familiar problem."
+      "10": "Genuinely original or a non-obvious recombination."
+
+  - key: feasibility
+    weight: 0.20
+    description: Can this be built with known, available means?
+    anchors:
+      "1": "Requires breakthroughs that don't exist yet."
+      "5": "Buildable but with significant unsolved pieces."
+      "10": "Clearly buildable today with well-understood methods."
+
+  - key: impact
+    weight: 0.30
+    description: How large, broad, and durable is the upside if it works?
+    anchors:
+      "1": "Marginal benefit to a tiny audience."
+      "5": "Solid benefit to a meaningful audience."
+      "10": "Large, broad, lasting benefit."
+
+  - key: effort
+    weight: 0.15
+    description: How little effort is needed to reach a first useful version? (10 = least effort)
+    anchors:
+      "1": "Years of work before anything useful exists."
+      "5": "A few months to a usable first version."
+      "10": "A useful first version in days to a couple of weeks."
+
+  - key: strategic_fit
+    weight: 0.15
+    description: How well does this align with the mission above?
+    anchors:
+      "1": "Off-mission or in tension with it."
+      "5": "Adjacent and compatible."
+      "10": "Directly advances the mission."
